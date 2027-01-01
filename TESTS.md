@@ -1,4 +1,4 @@
-# Network+ lab | Test record
+# Networking lab | Test record
 
 [Overview](README.md) · [Case study](CASE_STUDY.md)
 

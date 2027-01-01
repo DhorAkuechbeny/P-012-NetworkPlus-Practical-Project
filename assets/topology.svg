@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 605" width="1080" height="605" role="img" aria-labelledby="title desc">
-<title id="title">Network+ practical project | VirtualBox lab</title>
+<title id="title">Networking practical project | VirtualBox lab</title>
 <desc id="desc">Windows 11 reaches pfSense on a simulated WAN over an OpenVPN tunnel. Ubuntu Desktop and Ubuntu Server each use a separate internal LAN routed by pfSense.</desc>
 <style>
 text{font-family:'DejaVu Sans',sans-serif;fill:#102f49;font-size:18px}.head{font-size:26px;font-weight:bold}.tag{font-size:15px;font-weight:bold;letter-spacing:1.3px;fill:#126761}.light{fill:white}.muted{fill:#456074;font-size:16px}.info{font-size:17px;font-family:'DejaVu Sans Mono',monospace}.link{fill:none;stroke:#526e80;stroke-width:3}.vpn{stroke:#098573;stroke-width:4;stroke-dasharray:9 7;fill:none}
